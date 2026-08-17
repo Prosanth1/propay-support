@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Propay — Support</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --panel: #f5f5f7;
+    --text: #1c1c1e;
+    --muted: #5f5f66;
+    --rule: #e2e2e6;
+    --accent: #0a6cd8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #000000;
+      --panel: #1c1c1e;
+      --text: #f2f2f7;
+      --muted: #9d9da5;
+      --rule: #2f2f33;
+      --accent: #4ea3ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    padding: 24px 18px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 42rem; margin: 0 auto; }
+  h1 { font-size: 1.75rem; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.01em; }
+  h2 { font-size: 1.2rem; margin: 34px 0 8px; letter-spacing: -0.01em; }
+  h3 { font-size: 1.02rem; margin: 22px 0 4px; }
+  p, li { margin: 0 0 12px; }
+  ul { padding-left: 1.2em; margin: 0 0 12px; }
+  a { color: var(--accent); }
+  .updated { color: var(--muted); font-size: 0.9rem; margin: 0 0 24px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--rule);
+    border-radius: 14px;
+    padding: 16px 18px;
+    margin: 0 0 8px;
+  }
+  .card p:last-child { margin-bottom: 0; }
+  .email { font-weight: 600; }
+  .answer { color: var(--muted); }
+  hr { border: 0; border-top: 1px solid var(--rule); margin: 34px 0; }
+  footer { color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Propay Support</h1>
+  <p class="updated">Last updated: August 17, 2026</p>
+
+  <div class="card">
+    <p><strong>Propay</strong> is an iOS app for keeping your monthly
+    bills in one place and recording what you have paid, with five calculators
+    alongside it — Home, Car, Basic, Invest and Other. It records payments; it does
+    not move money. Everything stays on your device: no account, no server, no
+    analytics.</p>
+  </div>
+
+  <h2>Getting help</h2>
+  <p>Email <a class="email" href="mailto:replyprasanth@gmail.com">replyprasanth@gmail.com</a>
+  with what happened, what you expected, and your iOS version. A screenshot helps a
+  great deal. Replies usually go out within a few days.</p>
+  <p>There is also a Help screen inside the app — Profile → Help — with longer
+  answers to most of the questions below, and Profile → Send beta feedback, which
+  opens your own email app with any screenshots you attach.</p>
+  <p>Because Propay has no server and no account, there is nothing anyone can look up
+  on your behalf and no password to reset. If something has gone wrong with your
+  data, it is on your device, which is also where the fix will be.</p>
+
+  <h2>Frequently asked</h2>
+
+  <h3>Does Propay actually pay my bills?</h3>
+  <p class="answer">No. It records what you have paid so your totals are right — the
+  payment itself is still made by you, your bank or the biller. Moving money needs a
+  payment processor and a bank agreement, and Propay has neither. It never asks for
+  bank details, and it holds none.</p>
+
+  <h3>Where is my data, and is any of it on your servers?</h3>
+  <p class="answer">On your device, and nowhere else. Your bills, payment history,
+  profile and saved calculations live in Propay's own storage on the device you typed
+  them into. The app makes no network requests and has no analytics. That
+  is also why there is no sign-in: there is no account to sign in to. Deleting the
+  app deletes all of it, and Profile → Delete all data does the same on demand.</p>
+
+  <h3>How do I mark a bill paid, and undo it if I get it wrong?</h3>
+  <p class="answer">On the Dashboard, tap the circle next to a bill and then "Mark as
+  paid". Tap a category's circle to take everything unpaid inside it, or the circle
+  at the top to take the whole month. To undo, swipe the paid bill from left to right
+  and choose Undo — the payment record disappears from History and the bill goes back
+  to unpaid.</p>
+
+  <h3>Why am I not getting reminders?</h3>
+  <p class="answer">Three things to check, in order: the bell on the Dashboard is
+  switched on; iOS Settings → Notifications → Propay is allowed to notify you; and
+  the bill in question is still unpaid, since marking a bill paid cancels its
+  reminder. Reminders default to three days before a bill is due at 9:00 AM, and both
+  are adjustable from the bell. Free trials carry their own separate reminder, set on
+  each trial's own form — on the day it ends, or 1, 2, 3, 5, 7 or 14 days before.</p>
+
+  <h3>Can I share my bills with a partner, or lock the app with Face ID?</h3>
+  <p class="answer">Not yet, and the app says so rather than pretending otherwise.
+  Household sharing is included — the invitation codes, the roles and the permission
+  rules all work on your device — but carrying an invitation to a second phone needs
+  a server, and there isn't one. Face ID locking is shown in Profile → Coming soon,
+  switched off: with no account behind the app there would be no second way in, so a
+  phone with no passcode set could leave you locked out of your own bills. Both are
+  on the list in Profile → What's next?, where you can vote for what comes first.</p>
+
+  <h2>One thing worth stating plainly</h2>
+  <p>The calculators, including the paycheck and tax screens, are arithmetic on
+  numbers you chose. Tax brackets, rates and incentive figures are built into the app
+  for the 2026 tax year and labeled as estimates. Nothing in Propay is financial or
+  tax advice, and it is not a pay stub or a tax return. Anything that turns on your
+  own tax position is worth an hour with someone qualified.</p>
+
+  <h2>Privacy</h2>
+  <p>The full privacy policy is at <a href="privacy-policy.html">privacy-policy.html</a>.
+  The short version: Propay collects nothing and transmits nothing.</p>
+
+  <hr>
+  <footer>
+    <p>Propay Support —
+    <a href="mailto:replyprasanth@gmail.com">replyprasanth@gmail.com</a></p>
+  </footer>
+</main>
+</body>
+</html>
